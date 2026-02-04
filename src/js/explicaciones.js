@@ -1,4 +1,4 @@
-//Ejercicio 3
+//Ejercicio 2
 
 // Se guarda la edad del usuario en una variable
 let edad;
@@ -20,7 +20,7 @@ else {
 
 
 
-//Ejercicio 4
+//Ejercicio 3
 
 // Se utiliza un ciclo for para repetir una acción varias veces
 for (let i = 1; i <= 10; i++) {
@@ -29,7 +29,7 @@ for (let i = 1; i <= 10; i++) {
 }
 
 
-//ejercicio 5
+//ejercicio 4
 
 // Se guarda una palabra en una variable
 let palabra;
@@ -56,7 +56,7 @@ else {
 
 
 
-//Ejercicio 6
+//Ejercicio 5
 
 // Se guardan dos palabras en variables
 let palabra1;
@@ -85,13 +85,13 @@ else {
 }
 
 
-//ejercicio 7
+//ejercicio 6
 
 // Se guarda la contraseña en una variable
 let contraseña;
 
 // Se obtiene la longitud de la contraseña
-let longitud = contraseña.length;
+let longitudsegunda = contraseña.length;
 
 // Se evalúa si la contraseña es muy corta
 if (longitud < 8) {
